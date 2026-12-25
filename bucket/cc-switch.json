@@ -1,10 +1,10 @@
 {
-    "version": "4.0.61",
+    "version": "4.0.62",
     "description": "A cross-platform desktop All-in-One assistant tool for Claude Code, Codex & Gemini CLI.",
     "homepage": "https://github.com/farion1231/cc-switch",
     "license": "MIT",
-    "url": "https://github.com/farion1231/cc-switch/releases/download/v4.0.61/CC-Switch-v4.0.61-Windows.msi",
-    "hash": "be9736963d38f30485d0cab89f48337f21ac9ebd6ebcd7f61929116d6125f854",
+    "url": "https://github.com/farion1231/cc-switch/releases/download/v4.0.62/CC-Switch-v4.0.62-Windows.msi",
+    "hash": "a3804478d94d75630acefd20261337129f819e89ed9886d0582ff2080d11ae8c",
     "installer": {
         "script": [
             "Move-Item \"$dir\\Programs\\CC Switch\\cc-switch.exe\" \"$dir\\cc-switch.exe\" -Force",
